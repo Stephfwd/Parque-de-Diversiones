@@ -3,10 +3,10 @@
 :root {
     --bg-dark: #05070a;
     --panel-bg: rgba(13, 17, 23, 0.85);
-    --neon-purple: #bc13fe;
+    --neon-purple: #6f268c;
     --neon-cyan: #01ffff;
     --neon-pink: #ff0055;
-    --text-main: #e6edf3;
+    --text-main: #b73ac3f6;
     --text-dim: #8b949e;
     --shadow-purple: 0 0 15px rgba(188, 19, 254, 0.4);
     --shadow-cyan: 0 0 15px rgba(1, 255, 255, 0.4);
