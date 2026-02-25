@@ -1,0 +1,52 @@
+{
+  "atracciones": [
+    {
+      "id": "1011",
+      "nombre": "Gran Tobogán",
+      "categoria": "extrema",
+      "estado": "Activo",
+      "altura": "1.65",
+      "espera": "3"
+    },
+    {
+      "id": "21db",
+      "nombre": "Casa de terror",
+      "categoria": "terror",
+      "estado": "Fuera de servicio",
+      "altura": "1.48",
+      "espera": "4"
+    },
+    {
+      "id": "efac",
+      "nombre": "Montaña Rusa",
+      "categoria": "adrenalina",
+      "estado": "Activo",
+      "altura": "1.60",
+      "espera": "8"
+    },
+    {
+      "id": "7998",
+      "nombre": "Tobogan Acuatico",
+      "categoria": "acuaticas",
+      "estado": "Fuera de servicio",
+      "altura": "1.50",
+      "espera": "6"
+    },
+    {
+      "id": "0a00",
+      "nombre": "Cariritos Chocones",
+      "categoria": "familiar",
+      "estado": "Fuera de servicio",
+      "altura": "1.46",
+      "espera": "11"
+    },
+    {
+      "id": "86c7",
+      "nombre": "Carrusell",
+      "categoria": "familiar",
+      "estado": "Mantenimiento",
+      "altura": "1.45",
+      "espera": "12"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel administrativo Parque de Diversiones</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="panel-container">
+        <h1>🌌 Panel administrativo Parque de Diversiones</h1>
+
+        <div class="admin-form">
+            <div class="form-group">
+                <label for="nombre">Atracción:</label>
+                <input type="text" id="nombre_atraccion" placeholder="Nombre de la atracción estelar...">
+            </div>
+
+            <div class="form-group">
+                <label for="categoria">Categoría:</label>
+                <select name="categoria" id="categoria">
+                    <option value="">Seleccione una categoria</option>
+                    <option value="infantil">Infantil</option>
+                    <option value="familiar">Familiar</option>
+                    <option value="extrema">Extrema</option>
+                    <option value="acuaticas">Acuaticas</option>
+                    <option value="adrenalina">Adrenalina</option>
+                    <option value="terror">Terror</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="estado">Estado inicial:</label>
+                <select name="estado" id="estado_crear">
+                    <option value="Activo">Activo</option>
+                    <option value="Mantenimiento">Mantenimiento</option>
+                    <option value="Fuera de servicio">Fuera de servicio</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="altura">Altura mínima (cm):</label>
+                <input type="number" id="altura_minima" placeholder="Ej: 120">
+            </div>
+
+            <div class="form-group">
+                <label for="espera">Tiempo de espera (min):</label>
+                <input type="number" id="tiempo_espera" placeholder="Ej: 15">
+            </div>
+
+            <button id="btn_prin">⚡ Activar Atracción</button>
+        </div>
+
+        <div id="contenedor"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script type="module" src="../js/parque.js"></script>
+</body>
+
+</html>
